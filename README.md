@@ -53,7 +53,7 @@
 | [AnalystTwitterBot](https://github.com/hugo-potpot/AnalystTwitterBot) | — | `Python` | 0 | 19/03/2026 |
 | [arcade-moonlander](https://github.com/hugo-potpot/arcade-moonlander) | — | `TypeScript` | 0 | 12/12/2025 |
 
-> 🕐 Last updated: 08/12/2026 at 18:50 UTC+1
+> 🕐 Last updated: 09/12/2026 at 21:10 UTC+1
 <!-- PROJECTS-END -->
 
 ## 📫 Get in touch
